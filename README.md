@@ -3,14 +3,14 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Building+AI+into+real+products;TypeScript+%C2%B7+React+%C2%B7+Node.js+%C2%B7+Python;9+pull+requests+merged+in+open+source;Sole+engineer+on+a+live+restaurant+POS%2FERP" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Building+AI+into+real+products;TypeScript+%C2%B7+React+%C2%B7+Node.js+%C2%B7+Python;10+pull+requests+merged+in+open+source;Sole+engineer+on+a+live+restaurant+POS%2FERP" alt="Typing SVG"/>
 </div>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/zuhairkhalid"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
   <a href="mailto:zuhairkhalid229@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://zuhairkhalid.fwh.is"><img src="https://img.shields.io/badge/Portfolio-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Azuhairkhalid229+is%3Amerged+-user%3Azuhairkhalid229"><img src="https://img.shields.io/badge/Open%20source-9%20PRs%20merged-8957E5?style=for-the-badge&logo=github&logoColor=white" alt="9 open-source PRs merged"/></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Azuhairkhalid229+is%3Amerged+-user%3Azuhairkhalid229"><img src="https://img.shields.io/badge/Open%20source-10%20PRs%20merged-8957E5?style=for-the-badge&logo=github&logoColor=white" alt="10 open-source PRs merged"/></a>
 </p>
 
 ---
@@ -41,16 +41,17 @@ I build production software end to end, and I build AI into it.
 | [CrossGL/crosstl](https://github.com/CrossGL/crosstl) <br> ![stars](https://img.shields.io/github/stars/CrossGL/crosstl?style=flat-square&label=%E2%98%85&color=8957E5) | [#4606](https://github.com/CrossGL/crosstl/pull/4606) | Translated HIP warp shuffles now run in every lane, so they never read a lane that is inactive. |
 | [LargeModGames/spotatui](https://github.com/LargeModGames/spotatui) <br> ![stars](https://img.shields.io/github/stars/LargeModGames/spotatui?style=flat-square&label=%E2%98%85&color=8957E5) | [#1098](https://github.com/LargeModGames/spotatui/pull/1098) | `plugin update` reports a failed update and exits non-zero, instead of reporting success. |
 | [firefox-devtools/profiler](https://github.com/firefox-devtools/profiler) <br> ![stars](https://img.shields.io/github/stars/firefox-devtools/profiler?style=flat-square&label=%E2%98%85&color=8957E5) | [#6475](https://github.com/firefox-devtools/profiler/pull/6475) | The source view highlights Python, Go, Java and the other languages CodeMirror knows, each loaded on demand, instead of showing everything as JavaScript. |
+| [recommenders-team/recommenders](https://github.com/recommenders-team/recommenders) <br> ![stars](https://img.shields.io/github/stars/recommenders-team/recommenders?style=flat-square&label=%E2%98%85&color=8957E5) | [#2433](https://github.com/recommenders-team/recommenders/pull/2433) | The documentation workflow installs again on current pip, which dropped the `--no-use-pep517` option. |
 
 ### In review
 
 | Project | Pull request |
 | --- | --- |
-| [recommenders-team/recommenders](https://github.com/recommenders-team/recommenders) | [#2433](https://github.com/recommenders-team/recommenders/pull/2433) Fix the documentation workflow on current pip |
-| [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) | [#6223](https://github.com/open-gsd/gsd-core/pull/6223) Refuse a missing or flag-shaped `--default` value |
+| [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) | [#7199](https://github.com/open-gsd/gsd-core/pull/7199) Refuse a missing or flag-shaped `--default` value |
 | [indico/indico](https://github.com/indico/indico) | [#7904](https://github.com/indico/indico/pull/7904) Fix stretched images in rich-text output |
 | [microsoft/vscode-cmake-tools](https://github.com/microsoft/vscode-cmake-tools) | [#5165](https://github.com/microsoft/vscode-cmake-tools/pull/5165) Don't suggest C/C++ DevTools when AI features are disabled |
 | [inngest/inngest-js](https://github.com/inngest/inngest-js) | [#1862](https://github.com/inngest/inngest-js/pull/1862) Accept interface types as event payloads |
+| [elirantutia/vibeyard](https://github.com/elirantutia/vibeyard) | [#205](https://github.com/elirantutia/vibeyard/pull/205) Quit without waiting on a crashed or hung renderer, and reload after a crash |
 
 <p align="center">
   <a href="https://github.com/pulls?q=is%3Apr+author%3Azuhairkhalid229+-user%3Azuhairkhalid229">See all my pull requests on GitHub</a>
