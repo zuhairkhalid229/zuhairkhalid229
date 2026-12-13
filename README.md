@@ -47,7 +47,7 @@ I build production software end to end, and I build AI into it.
 
 | Project | Pull request |
 | --- | --- |
-| [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) | [#7199](https://github.com/open-gsd/gsd-core/pull/7199) Refuse a missing or flag-shaped `--default` value |
+| [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) | [#7201](https://github.com/open-gsd/gsd-core/pull/7201) Refuse a missing or flag-shaped `--default` value |
 | [indico/indico](https://github.com/indico/indico) | [#7904](https://github.com/indico/indico/pull/7904) Fix stretched images in rich-text output |
 | [microsoft/vscode-cmake-tools](https://github.com/microsoft/vscode-cmake-tools) | [#5165](https://github.com/microsoft/vscode-cmake-tools/pull/5165) Don't suggest C/C++ DevTools when AI features are disabled |
 | [inngest/inngest-js](https://github.com/inngest/inngest-js) | [#1862](https://github.com/inngest/inngest-js/pull/1862) Accept interface types as event payloads |
